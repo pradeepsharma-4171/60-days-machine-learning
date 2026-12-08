@@ -17,7 +17,7 @@
 
 ## Weekly Statistics
 
-LeetCode Problems Solved: 2
-ML Topics Completed: 1
-Projects/Practicals: 1
+LeetCode Problems Solved: 4
+ML Topics Completed: 2
+Projects/Practicals: 2
 
