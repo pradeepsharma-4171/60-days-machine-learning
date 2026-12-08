@@ -10,10 +10,10 @@
 - [x] Iris Data Preprocessing
 
 ### Day 02
-- [ ] Valid Anagram
-- [ ] Maximum Subarray
-- [ ] Linear Regression Theory
-- [ ] Linear Regression from Scratch
+- [x] Valid Anagram
+- [x] Maximum Subarray
+- [x] Linear Regression Theory
+- [x] Linear Regression from Scratch
 
 ## Weekly Statistics
 
